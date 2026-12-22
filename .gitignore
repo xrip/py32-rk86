@@ -1,0 +1,9 @@
+build/
+__pycache__/
+*.pyc
+*.o
+*.elf
+*.bin
+!mon32.bin
+*.hex
+*.map
